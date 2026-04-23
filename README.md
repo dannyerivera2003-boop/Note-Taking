@@ -1,4 +1,4 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+This is a [Next.js](https://nextjs.org) notes demo with local note editing plus an AI-powered voice memo flow for transcription and summarization.
 
 ## Getting Started
 
@@ -15,6 +15,18 @@ bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+To enable voice memo transcription and summarization, add your OpenAI API key before starting the app:
+
+```bash
+echo "OPENAI_API_KEY=your_key_here" >> .env.local
+```
+
+The voice memo panel supports browser recording and uploaded audio files, then sends the audio to OpenAI for:
+
+- speech-to-text transcription
+- AI-generated summaries, highlights, and action items
+- one-click note creation from the processed memo
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
